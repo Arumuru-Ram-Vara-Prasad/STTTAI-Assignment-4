@@ -1,4 +1,6 @@
-﻿# Assignment 4: PropTech Startup Strategy - Rent Prediction Pipeline
+
+ https://huggingface.co/spaces/RAMVARAPRASADML/urbanest-rent-predictor
+ # Assignment 4: PropTech Startup Strategy - Rent Prediction Pipeline
 
 **Course**: Software Tools and Techniques for AI
 
